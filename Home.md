@@ -1,0 +1,1 @@
+Core Meeting notes: https://github.com/seqan/seqan3/wiki/Core-Meeting-notes
